@@ -16,3 +16,6 @@ UserStory4 : El usuario tiene que poder realizar una operación monetaria a la v
 ## Tercer sprint
 En esta segunda parte del módulo pesos se debe habilitar el giro al descubierto sobre el saldo actual. El importe será equivalente a un 10% del saldo disponible en la actual operación. Por ejemplo, para un saldo de $10000 el descubierto válido será de $1000. No será otorgado crédito al descubierto para saldos negativos. Y al producirse un nuevo ingreso de dinero deberá saldarse la deuda.
 También deberá permitir la transferencia entre otras cuentas registradas en la billetera digital Clip Money. No se admitirán giros al descubierto en transferencias.
+
+UserStory1 : El usuario debe poder realizar la operación de giro al descubierto sin excederse de un valor superior a su saldo, mas el 10% del mismo.
+UserStory2: Se deberán poder realizar transferencias entre dos cuentas registradas en la billetera digital.
