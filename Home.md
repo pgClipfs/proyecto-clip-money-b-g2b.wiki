@@ -18,4 +18,6 @@ En esta segunda parte del módulo pesos se debe habilitar el giro al descubierto
 También deberá permitir la transferencia entre otras cuentas registradas en la billetera digital Clip Money. No se admitirán giros al descubierto en transferencias.
 
 UserStory1 : El usuario debe poder realizar la operación de giro al descubierto sin excederse de un valor superior a su saldo, mas el 10% del mismo.
+
+
 UserStory2: Se deberán poder realizar transferencias entre dos cuentas registradas en la billetera digital.
