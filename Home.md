@@ -13,3 +13,6 @@ UserStory2 : El usuario tiene que poder editar sus datos y/o agregar sus datos n
 UserStory3 : El usuario tiene que poder activar su cuenta en pesos para poder realizar operaciones monetarias.
 
 UserStory4 : El usuario tiene que poder realizar una operación monetaria a la vez para gestionar su dinero.
+## Tercer sprint
+En esta segunda parte del módulo pesos se debe habilitar el giro al descubierto sobre el saldo actual. El importe será equivalente a un 10% del saldo disponible en la actual operación. Por ejemplo, para un saldo de $10000 el descubierto válido será de $1000. No será otorgado crédito al descubierto para saldos negativos. Y al producirse un nuevo ingreso de dinero deberá saldarse la deuda.
+También deberá permitir la transferencia entre otras cuentas registradas en la billetera digital Clip Money. No se admitirán giros al descubierto en transferencias.
